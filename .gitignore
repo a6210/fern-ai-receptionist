@@ -1,0 +1,8 @@
+*.sqlite*
+.env*
+*.zip
+__pycache__/
+.venv/
+*.pem
+.DS_Store
+Plan.md
